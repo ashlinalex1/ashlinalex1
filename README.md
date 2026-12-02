@@ -110,12 +110,7 @@ Full-stack AI web app delivering real-time stock insights from live news feeds.
 
 ---
 
-### 📊 GitHub Stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=ashlinalex1&show_icons=true&theme=tokyonight&title_color=388bff&icon_color=388bff&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=ashlinalex1&layout=compact&theme=tokyonight&title_color=388bff&icon_color=388bff&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
-</p>
 
 ### 📈 Contribution Graph
 
