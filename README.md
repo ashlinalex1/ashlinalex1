@@ -112,11 +112,6 @@ Full-stack AI web app delivering real-time stock insights from live news feeds.
 
 
 
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=ashlinalex1&bg_color=00000000&color=388bff&line=388bff&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
 
 ## 🎓 Education
 
